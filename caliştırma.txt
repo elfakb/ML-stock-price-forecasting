@@ -1,0 +1,35 @@
+train et 
+
+python -m scripts.run_training     
+python -m src.fetcher
+python -m scripts.run_training  
+python -m scripts.run_prediction    
+python -m evaluation.metrics    
+python -m evaluation.backtesting
+
+predict et 
+% python -m scripts.run_prediction
+
+
+metriclere bak 
+ python -m evaluation.metrics  
+
+
+cache temizleme
+ing % rm -rf data/cache/*           
+
+
+fast api
+uvicorn api.main:app --reload
+
+
+streamlit 
+streamlit run dashboard/app.py
+
+
+# Start the API
+uvicorn api.main:app --reload
+
+# Launch the dashboard
+streamlit run dashboard/app.py
+```
