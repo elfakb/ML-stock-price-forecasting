@@ -141,6 +141,9 @@ streamlit run dashboard/app.py
 ## DEMO
 
 
+https://github.com/user-attachments/assets/a8b9dda1-61b1-46d6-8274-7f712fb97db5
+
+
 
 # BIST 30 Hisse Senedi Tahmin Sistemi
 
