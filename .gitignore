@@ -1,0 +1,23 @@
+
+data/cache/
+data/raw/
+
+
+models_saved/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Ortam
+.env
+.venv/
+venv/
+
+
+results/
+
+# Jupyter
+.ipynb_checkpoints/
